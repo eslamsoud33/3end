@@ -1,0 +1,20 @@
+{
+  "name": "موسوعة الكنز التعليمي",
+  "short_name": "الكنز التعليمي",
+  "start_url": "/3end/",
+  "display": "standalone",
+  "background_color": "#fcfcfc",
+  "theme_color": "#1F2937",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
